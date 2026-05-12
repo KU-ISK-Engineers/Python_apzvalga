@@ -4,7 +4,7 @@ from dm_control import viewer
 
 print("--- Visi robotai: ---")
 for domain_name, task_name in suite.ALL_TASKS:
-    print(f"Robot: {domain_name:<15} | Task: {task_name}")
+    print(f"Robotas: {domain_name:<15} | Užduotis: {task_name}")
 print()
 
 env = suite.load(domain_name="humanoid", task_name="stand", task_kwargs={'time_limit': float('inf')})

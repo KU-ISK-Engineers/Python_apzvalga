@@ -45,7 +45,6 @@ async def on_message(message):
             await message.add_reaction('⬇️')
             await message.channel.send('Mažiau!')
         else:
-            await message.add_reaction('🎉')
             await message.channel.send(f'TEISINGAI! {message.author.mention} atspėjo skaičių **{slaptas_skaicius}**!')
             zaidimas_vyksta = False  # Žaidimas baigiasi
 

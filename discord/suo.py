@@ -1,7 +1,7 @@
 # https://discord.com/developers/home
 
 import discord
-import httpx  # Naudojame httpx vietoj aiohttp
+import httpx  
 
 intents = discord.Intents.default()
 intents.message_content = True
