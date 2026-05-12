@@ -1,0 +1,4 @@
+httpx
+moviepy
+numpy
+Pillow
